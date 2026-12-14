@@ -1,4 +1,3 @@
-
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -8,7 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        cine: {
+        free: {
           bg: "#090B12",
           surface: "#121522",
           card: "#191E2D",
