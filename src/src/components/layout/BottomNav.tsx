@@ -1,35 +1,49 @@
-
 import { NavLink } from 'react-router-dom'
-import { Home, Search, Bookmark, UserRound } from 'lucide-react'
+import { Home, Search, Bookmark } from 'lucide-react'
 
-const items = [
-  { label: 'Home', path: '/', icon: Home, end: true },
-  { label: 'Search', path: '/search', icon: Search, end: false },
-  { label: 'My List', path: '/profile', icon: Bookmark, end: false },
-  { label: 'Profile', path: '/profile', icon: UserRound, end: false },
+const navigationItems = [
+  {
+    label: 'Home',
+    path: '/',
+    icon: Home,
+  },
+  {
+    label: 'Search',
+    path: '/search',
+    icon: Search,
+  },
+  {
+    label: 'My List',
+    path: '/profile',
+    icon: Bookmark,
+  },
 ]
 
 export function BottomNav() {
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-white/10 bg-[#090b12]/95 px-3 pb-[env(safe-area-inset-bottom)] pt-2 backdrop-blur-xl md:hidden">
-      <div className="mx-auto flex max-w-lg items-center justify-around">
-        {items.map(({ label, path, icon: Icon, end }) => (
-          <NavLink
-            key={label}
-            to={path}
-            end={end}
-            className={({ isActive }) =>
-              `flex min-w-[60px] flex-col items-center gap-1 rounded-xl px-3 py-2 text-xs font-medium transition-colors ${
-                isActive
-                  ? 'text-cine-primary'
-                  : 'text-cine-muted hover:text-white'
-              }`
-            }
-          >
-            <Icon className="h-5 w-5" />
-            <span>{label}</span>
-          </NavLink>
-        ))}
+    <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-white/10 bg-[#090b12]/95 backdrop-blur-lg md:hidden">
+      <div className="mx-auto flex max-w-lg items-center justify-around px-4 py-3">
+        {navigationItems.map((item) => {
+          const Icon = item.icon
+
+          return (
+            <NavLink
+              key={item.path}
+              to={item.path}
+              end={item.path === '/'}
+              className={({ isActive }) =>
+                `flex flex-col items-center gap-1 text-xs transition-colors ${
+                  isActive
+                    ? 'text-purple-400'
+                    : 'text-slate-400 hover:text-white'
+                }`
+              }
+            >
+              <Icon size={21} />
+              <span>{item.label}</span>
+            </NavLink>
+          )
+        })}
       </div>
     </nav>
   )
