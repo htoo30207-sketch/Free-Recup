@@ -1,5 +1,1 @@
-export { HomePage } from './Home/HomePage'
-export { MovieDetailPage } from './Detail/MovieDetailPage'
-export { SearchPage } from './Search/SearchPage'
-export { WatchPage } from './Watch/WatchPage'
-export { ProfilePage } from './Profile/ProfilePage'
+
