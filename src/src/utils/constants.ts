@@ -1,5 +1,4 @@
-
-export const APP_NAME = 'CineVerse'
+export const APP_NAME = 'Free Recup'
 
 export const APP_DESCRIPTION =
   'Discover movies, stories and movie recaps.'
@@ -38,8 +37,11 @@ export const MOVIE_GENRES = [
 export const DEFAULT_PAGE_SIZE = 20
 
 export const STORAGE_KEYS = {
-  FAVORITES: 'cineverse_favorites',
-  WATCH_HISTORY: 'cineverse_watch_history',
-  WATCH_PROGRESS: 'cineverse_watch_progress',
-  THEME: 'cineverse_theme',
+  FAVORITES: 'free-recup_favorites',
+  WATCH_HISTORY: 'free-recup_watch_history',
+  WATCH_PROGRESS: 'free-recup_watch_progress',
+  THEME: 'free-recup_theme',
 }
+
+
+
